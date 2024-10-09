@@ -1,1 +1,1 @@
-Seja bem vindo a pagina do Calcula-Consumo!
+Seja bem vindo à wiki do Calcula-Consumo!
