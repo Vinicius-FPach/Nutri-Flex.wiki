@@ -8,7 +8,7 @@ Por ter de consumir alimentos que não gosta ou que são muitos caros muitas pes
 # 2.Descrição do Sistema:
  Defina quais serão as funcionalidades principais do sistema. Explique de forma clara o que o sistema irá realizar e como ele ajudará a solucionar o problema identificado.
 
-O usuário irá criar uma dieta, que poderá dar um nome, informando a sua dieta e os alimentos que integram ela, juntamente de outras informações nutricionais e o consumo calórico desejado, assim como seu biotipo e seu objetivo com aquela dieta(ganho de massa magra, perda de gordura, etc), após isso o usuário salva o perfil e pode editá-lo removendo alimentos dele, o sistema dá sugestões de alimentos com informações nutricionais semelhantes baseado no objetivo daquele perfil.
+O usuário irá criar uma dieta, que poderá dar um nome, informando a sua dieta e os alimentos que integram ela, juntamente de outras informações nutricionais e o consumo calórico desejado, assim como seu biotipo e seu objetivo com aquela dieta(ganho de massa magra, perda de gordura, etc), após isso o usuário salva a dieta e pode editá-la removendo alimentos dela, o sistema dá sugestões de alimentos com informações nutricionais semelhantes baseado no objetivo daquele perfil.
 
    **Tipos de Usuário**
 
