@@ -1,1 +1,1 @@
-Aonde fica os diagramas
+Diagramas da atividade
