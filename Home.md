@@ -5,4 +5,5 @@ O Nutri-Flex é um Sistema de Gestão de Consumo Calórico para auxiliar a não 
 Sumário
 
  1.[Descrição do sistema](https://github.com/Vinicius-FPach/Nutri-Flex/wiki/Tema-e-Descrição-do-Sistema)
- 2.
+
+ 2.[Diagramas](https://github.com/Vinicius-FPach/Nutri-Flex/wiki/Diagramas)
