@@ -1,8 +1,8 @@
 Membros do projeto 
 
-Admnistradores:
+**Admnistradores:**
 
 Vinicius Ferreira Pacheco
 
-Colaboradores:
+**Colaboradores:**
 Vinicius Ferreira Pacheco
