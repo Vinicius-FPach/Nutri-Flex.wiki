@@ -1,9 +1,17 @@
 ## 2.Diagramas da atividade
 
-**O Nutri-Flex se concentra em duas atividades principais: A criação da dieta e a criação do Feed(por parte do nutricionista). Abaixo estão os diagramas junto de um vídeo explicativo.**
+**O Nutri-Flex se concentra em duas atividades principais: A criação da dieta e a visualização do Feed. Abaixo estão os diagramas junto de um vídeo explicativo.**
 
 ### Criação de dieta
+![dietacriada drawio](https://github.com/user-attachments/assets/b2dc4064-9c73-429a-9901-2ae267b759cc)
 
-![Diagrama Feed](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=3Diag.drawio#R%3Cmxfile%3E%3Cdiagram%20name%3D%22P%C3%A1gina-1%22%20id%3D%22lhHYofVLhcgdrFMq4dHz%22%3E5Vpde6I4FP41XHYeAoJ6WWs7%2B9HZ7T7udraXKaSSHSBMEkbtr98EEhFClbZ%2BYOdGyclJJOc939Fyr5LlZwqz6AsJUWw5dri03KnlOMC2x%2BJLUlYlxXMVYU5xqJgqwgw%2FI71SUXMcIlZj5ITEHGd1YkDSFAW8RoOUkkWd7YnE9V%2FN4BwZhFkAY5P6FYc8KqkjZ1jRf0F4HulfBr46XwI1szoJi2BIFhsk99pyryghvHxKllcolsLTcinX3bwwu34xilLeZcG34O%2Bx%2B%2BvvI%2Fduksd%2Fgoevf02zC7XLDxjn6sBTxAKKrSvXuhwWny6R8CHxccnxDxxC8exeiuE9ZjmM8TOkYnCDUKjOyVdaeGyBkximYjQJIhyHt3BFcvmyjMPgmx5NKGIC9zt9EtAgfYFSm2xBjQjFzyTlMFZsYh%2FKldI4dY6Z%2FAm9jid6hSk1LQJEOVpukJQUPyOSIE5XgkXNOq5CVKm0a3vleFEpCFgrcLShHZ6viFBp5Xy9eQWceFDYvQJHx8DRcvxYCvdJSKOGiv89J3righWyk2gCP1sW8tHz4mkuv%2F9heaEHgGKiNxXvWO5bsmwDfgtEXdDZqrW7IVMQaRvciZAzOBRCriEkFApPo4aE8ojMSQrj64o6oSRPQxQqOVU8t4RkSmL%2FIc5XSrww56QuTyFGuvpXrS8GD3LwydPD6XJzcrpSo444KK1jJKcB2sI3UI4b0jnatp9f8knBbEWVohgKX1R30XtHbNBiU00I41gEIgnVIsIczTJYyGEhYmEdCMiyMjo94aUE9JUS7u6cRnXfBBzTN41a9H50KLX3fmK19zuq%2FbBXau8ban8rxJ%2BbPj6CmXxESxkCQpI%2FFjOgBiDYbRqHsgThy3eaAnCOaQtDQ7JXMQ6kaG2UWPJVdOy9R1VOVcXjMwPA7eCLjgvA6BTOaM9OZbxvZ6GW3hFcJIo6jjgN8HyvvkXp1dSqBi7r13g7VGPDVtblhiCTtXWIwk%2BaDmFSxoRxdnZm4vt9MxOdGP%2BUQRs4HaM2cI9jicAenNYUgdkk%2BGPdGWjRk1v4iOJG%2BhvjeSqeA4GRCG3uRJoHDmB8qSYSHIalGsnCH5YmKtHN5KmKc3oTy5u%2BokZUQlONIbWltS4Fuxvohf3JGQ8U2m8FU7OQpyeGDgOT2QN4Kb2YoXmO6WZqYadEOVC5g%2Fa0oQkwjUjymLPTuctRo%2FsCwPBTi8O0Wxzm2HsZrvc5TNcQvWkZvSsVgT0EOyPPUYtF0FZy76mNNcOMowSebQfL79rCcu2DwXPiYr5KBR42596XF2id250YdC3nQb%2FqeWAW9GtbEEQs33SJH2U8qKXRdliM0pxTHGCSijVQEr7n8i6AVXcDla0xGVeKZRuRJUOx5MprbeTT5uhrP%2FPmWlY4mraoc9w03ewn3G%2BBM4GYFUpXJGEFwKgNXxgjyCVUE1dAxSoEmdaacwOvWWF5rRnDcbE7SSviJVdqH9mV6vRotyvt140AMLsSM5y0ItmTIkip2X6KIJ3mKjPSSUx%2FSyLnIzYyDmBl%2FUpYnLPsNzj77DcMBvp%2FM6uarHtsamb34bcy35OAibwQFanFPE82cw6GObTcGwPWfXcZ3p%2FweW3l1zF7DI7ZY7ikCXxG6RlmZM3bhR5kZPq28GNlZB1DxbBjpNBWfuie96DR8h6MG7AfuOXtfMhOR0dlAF21Ye9Xke8zYL9PmB3ZgDvfWjl7v7V6H2hmD6PfFZXWsv1UVE6zA9%2F7NK9XfYsjO0ZtOye4Gn7ByMSw%2BgN5iXH1N3z3%2Bn8%3D%3C%2Fdiagram%3E%3C%2Fmxfile%3E)
+### Visualização do Feed
+![3Diag drawio](https://github.com/user-attachments/assets/2e98f16e-dc5c-4fdb-a4f5-87782f54fd89)
+
+
+### Atualização/Adição de alimento
+![Atualiza drawio](https://github.com/user-attachments/assets/c07cdc95-89d9-4182-ba9a-067030f188e7)
+
+
 
 ### Link do Vídeo:
