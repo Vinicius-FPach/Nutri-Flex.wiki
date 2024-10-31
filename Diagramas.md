@@ -1,4 +1,4 @@
-## 2.Diagramas da atividade
+## Diagramas da atividade
 
 **O Nutri-Flex se concentra em duas atividades principais: A criação da dieta e a visualização do Feed. Abaixo estão os diagramas junto de um vídeo explicativo.**
 
