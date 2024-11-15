@@ -1,4 +1,4 @@
-Link do Vídeo:
+Link do Vídeo: https://youtu.be/VmEDTPoNUGo
 ---
 
 Sobre o modelo:
