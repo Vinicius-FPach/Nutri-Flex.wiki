@@ -8,4 +8,4 @@ Sumário
 
  2.[Diagramas](https://github.com/Vinicius-FPach/Nutri-Flex/wiki/Diagramas)
  
- 3.[Modelagem do Banco](https://github.com/Vinicius-FPach/Nutri-Flex.wiki.git)
+ 3.[Modelagem do Banco](https://github.com/Vinicius-FPach/Nutri-Flex/wiki/Modelagem-Banco-de-Dados)
