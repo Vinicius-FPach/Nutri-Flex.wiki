@@ -7,3 +7,5 @@ Sumário
  1.[Descrição do sistema](https://github.com/Vinicius-FPach/Nutri-Flex/wiki/Tema-e-Descrição-do-Sistema)
 
  2.[Diagramas](https://github.com/Vinicius-FPach/Nutri-Flex/wiki/Diagramas)
+ 
+ 3.[Modelagem do Banco](https://github.com/Vinicius-FPach/Nutri-Flex.wiki.git)
